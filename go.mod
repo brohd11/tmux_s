@@ -1,6 +1,6 @@
 module github.com/brohd11/tmux_s
 
-go 1.26.4
+go 1.27.5
 
 require (
 	github.com/brohd11/goutil v0.2.1
